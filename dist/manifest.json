@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "全球新闻雷达",
+  "version": "0.1.0",
+  "description": "聚合全球、经济、财经、科技、科学新闻，并生成中文摘要和热度排序。",
+  "permissions": ["alarms", "notifications", "sidePanel", "storage"],
+  "host_permissions": [
+    "https://api.openai.com/*",
+    "https://api-free.deepl.com/*",
+    "https://api.deepl.com/*",
+    "https://feeds.bbci.co.uk/*",
+    "https://www.theguardian.com/*",
+    "https://www.cnbc.com/*",
+    "https://news.ycombinator.com/*",
+    "https://www.nasa.gov/*"
+  ],
+  "optional_host_permissions": ["https://*/*"],
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "全球新闻雷达",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/radar.svg",
+      "32": "icons/radar.svg",
+      "128": "icons/radar.svg"
+    }
+  },
+  "icons": {
+    "16": "icons/radar.svg",
+    "32": "icons/radar.svg",
+    "128": "icons/radar.svg"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "options_page": "options.html"
+}
